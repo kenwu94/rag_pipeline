@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+chroma_db/
+bm25_index.pkl
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
